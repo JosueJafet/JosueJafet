@@ -1,20 +1,67 @@
-### Hola, soy Josue Jafet 👋
+<div align="center">
 
-Desarrollador full-stack en formación, estudiante de Ingeniería en Sistemas en Honduras y actualmente en la Práctica Profesional Supervisada en la Universidad Católica de Honduras.
+# Hola, soy Josue Jafet 👋
 
-Construyo productos completos: desde el modelo de datos y la API hasta la interfaz móvil o web. Me gusta aprender implementando, y cada proyecto de esta lista me ha enseñado algo que aplico en el siguiente.
+### Desarrollador full-stack en formación · Ingeniería en Sistemas · Honduras
 
-**Stack:** Flutter · TypeScript · NestJS · Next.js · React · Prisma · PostgreSQL · Supabase · Firebase · Docker
+Construyo productos completos: desde el modelo de datos y la API hasta la interfaz móvil o web.
+Aprendo implementando, y cada proyecto de abajo me enseñó algo que aplico en el siguiente.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecta_conmigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josue-ramos-486374399)
+[![GitHub](https://img.shields.io/badge/GitHub-JosueJafet-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JosueJafet)
+
+</div>
+
+---
+
+## 🛠️ Stack
+
+<div align="center">
+
+![Flutter](https://skillicons.dev/icons?i=flutter)
+![TypeScript](https://skillicons.dev/icons?i=typescript)
+![React](https://skillicons.dev/icons?i=react)
+![Next.js](https://skillicons.dev/icons?i=nextjs)
+![NestJS](https://skillicons.dev/icons?i=nestjs)
+![Prisma](https://skillicons.dev/icons?i=prisma)
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
+![Supabase](https://skillicons.dev/icons?i=supabase)
+![Firebase](https://skillicons.dev/icons?i=firebase)
+![Docker](https://skillicons.dev/icons?i=docker)
+
+</div>
+
+---
 
 ## 🚀 Proyectos destacados
 
-- **[Zungofee Mobile](https://github.com/JosueJafet/ZUNGOFFEE-MOVIL-APP)**: app móvil en Flutter para gestionar bodegas de café con varias empresas en una misma plataforma (multi-tenant). Incluye compras, ventas, inventario, clientes, proveedores, reportes y notificaciones push, con estado manejado con Riverpod y consumo de una API existente.
-- **[Factur_IA](https://github.com/JosueJafet/Factur_IA)**: aplicación full-stack para gestionar facturas. Usa IA de Google para extraer datos de los documentos, autenticación con NextAuth, generación de PDF y envío de correos.
-- **[COWORKING_API](https://github.com/JosueJafet/COWORKING_API)**: API REST para una plataforma de coworking con NestJS y Prisma. Maneja usuarios, espacios y reservaciones, con autenticación por JWT, guards y estrategias de Passport.
-- **[CoffeeStock](https://github.com/JosueJafet/CoffeeStock)**: panel de control para una tienda de café, con ventas, compras, inventario, movimientos y reportes con gráficas, construido con Next.js y Supabase.
-- **[karlas-cleaning-website](https://github.com/JosueJafet/karlas-cleaning-website)**: sitio web para un negocio de limpieza, hecho con React, Vite y Tailwind. Incluye animaciones, SEO, botón flotante de WhatsApp, testimonios y preguntas frecuentes.
-- **CAMO-TH · Sistema integral de Talento Humano** (repo privado): plataforma web que reúne en un solo lugar los procesos de RR. HH.: expedientes de colaboradores, vacaciones, permisos, incapacidades, asistencia biométrica, evaluaciones y reportes. Incluye aprobaciones según el cargo, bitácora de auditoría y control de acceso por roles. Construida con Next.js, TypeScript y Supabase (PostgreSQL, Auth y Storage), con seguridad a nivel de fila en todas las tablas y más de 200 migraciones versionadas.
+| Proyecto | Qué es | Stack |
+| :--- | :--- | :--- |
+| 📱 **[Zungofee Mobile](https://github.com/JosueJafet/ZUNGOFFEE-MOVIL-APP)** | App móvil para gestionar bodegas de café, multi-tenant: compras, ventas, inventario, clientes, proveedores, reportes y notificaciones push. | Flutter · Riverpod · Supabase · Firebase |
+| 🧾 **[Factur_IA](https://github.com/JosueJafet/Factur_IA)** | Gestión de facturas con extracción de datos mediante IA, autenticación, generación de PDF y envío de correos. | Next.js · Prisma · NextAuth · Google AI |
+| 🏢 **[COWORKING_API](https://github.com/JosueJafet/COWORKING_API)** | API REST para una plataforma de coworking: usuarios, espacios y reservaciones con autenticación JWT. | NestJS · Prisma · Passport · JWT |
+| ☕ **[CoffeeStock](https://github.com/JosueJafet/CoffeeStock)** | Panel de control para una tienda de café: ventas, compras, inventario, movimientos y reportes con gráficas. | Next.js · Supabase · Chart.js |
+| 🧹 **[Karla's Cleaning](https://github.com/JosueJafet/karlas-cleaning-website)** | Sitio web para un negocio de limpieza, con animaciones, SEO, botón de WhatsApp y testimonios. | React · Vite · Tailwind |
+| 🔒 **CAMO-TH · Talento Humano** *(privado)* | Plataforma integral para RR. HH.: expedientes, vacaciones, permisos, incapacidades, asistencia biométrica, evaluaciones y reportes. Aprobaciones por cargo, bitácora de auditoría y control de acceso por roles. | Next.js · TypeScript · Supabase |
 
-## 📫 Contacto
+---
 
-¿Quieres platicar de un proyecto o de una oportunidad? Escríbeme por [LinkedIn](https://www.linkedin.com/in/josue-ramos-486374399) o abre un issue en cualquiera de mis repos.
+## 📊 Mis números en GitHub
+
+<div align="center">
+
+![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=JosueJafet&show_icons=true&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 📫 Hablemos
+
+¿Tienes un proyecto en mente o una oportunidad? Escríbeme por **[LinkedIn](https://www.linkedin.com/in/josue-ramos-486374399)** o abre un issue en cualquiera de mis repos.
+
+<div align="center">
+
+⭐ *Si un proyecto te parece útil, una estrella ayuda mucho.* ⭐
+
+</div>
