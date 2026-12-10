@@ -46,16 +46,6 @@ Aprendo implementando, y cada proyecto de abajo me enseñó algo que aplico en e
 
 ---
 
-## 📊 Mis números en GitHub
-
-<div align="center">
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=JosueJafet&show_icons=true&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 ## 📫 Hablemos
 
 ¿Tienes un proyecto en mente o una oportunidad? Escríbeme por **[LinkedIn](https://www.linkedin.com/in/josue-ramos-486374399)** o abre un issue en cualquiera de mis repos.
