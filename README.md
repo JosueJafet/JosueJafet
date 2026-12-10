@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hola, soy Josue Jafet 👋
 
-<!--
-**JosueJafet/JosueJafet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería en Sistemas / Software en Honduras, en la etapa de Práctica Profesional Supervisada en la Universidad Católica de Honduras.
 
-Here are some ideas to get you started:
+Me gusta construir aplicaciones completas: desde la API y la base de datos hasta la interfaz, aprendiendo haciendo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack que uso:** Flutter · TypeScript · NestJS · Next.js · Prisma · PostgreSQL · Express · Firebase · Docker
+
+## 🚀 Proyectos destacados
+
+- **[Zungofee Mobile](https://github.com/JosueJafet/ZUNGOFFEE-MOVIL-APP)**: app Flutter para gestionar bodegas de café, multi-tenant, conectada a una API NestJS con Prisma y PostgreSQL.
+- **[Factur_IA](https://github.com/JosueJafet/Factur_IA)**: aplicación full-stack para gestionar facturas con extracción de datos mediante IA.
+- **[COWORKING_API](https://github.com/JosueJafet/COWORKING_API)**: API para una plataforma de coworking.
+- **[CoffeeStock](https://github.com/JosueJafet/CoffeeStock)**: sistema de control de inventario para una tienda de café (proyecto de Contabilidad, con Odoo).
+- **[karlas-cleaning-website](https://github.com/JosueJafet/karlas-cleaning-website)**: sitio web para un negocio de limpieza.
+
+## 📫 Contacto
+
+Si quieres platicar de proyectos o oportunidades, escríbeme a través de [LinkedIn](https://www.linkedin.com/) o abre un issue en cualquiera de mis repos.
