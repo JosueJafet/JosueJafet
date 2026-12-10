@@ -13,8 +13,8 @@ Me gusta construir aplicaciones completas: desde la API y la base de datos hasta
 - **[COWORKING_API](https://github.com/JosueJafet/COWORKING_API)**: API para una plataforma de coworking.
 - **[CoffeeStock](https://github.com/JosueJafet/CoffeeStock)**: sistema de control de inventario para una tienda de café (proyecto de Contabilidad, con Odoo).
 - **[karlas-cleaning-website](https://github.com/JosueJafet/karlas-cleaning-website)**: sitio web para un negocio de limpieza.
+- **CAMO (Sistema de Gestión de Talento Humano)**: sistema para gestionar el talento humano de una organización. Proyecto privado, así que no tiene enlace público.
 
 ## 📫 Contacto
 
-Si quieres platicar de proyectos o oportunidades, escríbeme a través de [LinkedIn](www.linkedin.com/in/
-josue-ramos-486374399) o abre un issue en cualquiera de mis repos.
+Si quieres platicar de proyectos o oportunidades, escríbeme a través de [LinkedIn](https://www.linkedin.com/in/josue-ramos-486374399) o abre un issue en cualquiera de mis repos.
