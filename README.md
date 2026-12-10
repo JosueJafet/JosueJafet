@@ -13,7 +13,7 @@ Me gusta construir aplicaciones completas: desde la API y la base de datos hasta
 - **[COWORKING_API](https://github.com/JosueJafet/COWORKING_API)**: API para una plataforma de coworking.
 - **[CoffeeStock](https://github.com/JosueJafet/CoffeeStock)**: sistema de control de inventario para una tienda de café (proyecto de Contabilidad, con Odoo).
 - **[karlas-cleaning-website](https://github.com/JosueJafet/karlas-cleaning-website)**: sitio web para un negocio de limpieza.
-- **CAMO (Sistema de Gestión de Talento Humano)**: sistema para gestionar el talento humano de una organización. Proyecto privado, así que no tiene enlace público.
+- **CAMO-TH · Sistema integral de Talento Humano** (repo privado): plataforma web que reúne en un solo lugar los procesos de RR. HH.: expedientes de colaboradores, vacaciones, permisos, incapacidades, asistencia biométrica, evaluaciones y reportes. Incluye aprobaciones según el cargo, bitácora de auditoría y control de acceso por roles. Construida con Next.js, TypeScript y Supabase (PostgreSQL, Auth y Storage), con seguridad a nivel de fila en todas las tablas y más de 200 migraciones versionadas.
 
 ## 📫 Contacto
 
