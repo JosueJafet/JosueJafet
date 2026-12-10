@@ -16,4 +16,5 @@ Me gusta construir aplicaciones completas: desde la API y la base de datos hasta
 
 ## 📫 Contacto
 
-Si quieres platicar de proyectos o oportunidades, escríbeme a través de [LinkedIn](https://www.linkedin.com/) o abre un issue en cualquiera de mis repos.
+Si quieres platicar de proyectos o oportunidades, escríbeme a través de [LinkedIn](www.linkedin.com/in/
+josue-ramos-486374399) o abre un issue en cualquiera de mis repos.
